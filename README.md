@@ -93,6 +93,6 @@ Through this project, I practised:
 
 ---
 
-**Author:** [Your GitHub Username]
+**Author:** [Jeffbraka - arch]
 
 *This project is part of my journey towards becoming a better Python developer through practical projects and working with real-world data.*
