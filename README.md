@@ -44,7 +44,7 @@ The application then processes the JSON response and displays the relevant weath
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone [(https://github.com/jeffbraka-arch/simple-weather-app)
 ```
 
 **2. Navigate into the project directory**
